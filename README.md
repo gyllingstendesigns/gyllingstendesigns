@@ -18,22 +18,21 @@ I enjoy taking complex processes, awkward interfaces, and everyday annoyances an
 
 ## What I build
 
-### 🌐 Websites
+### Websites
 
 Modern, responsive websites that balance design, usability, and maintainability.
 
-### ⚙️ Web Applications
+### Web Applications
 
 Internal tools, intranets, admin systems, dashboards, and business applications.
 
-### 🛠 Process Improvement
+### Process Improvement
 
 I love finding bottlenecks, reducing unnecessary steps, and making digital workflows feel more natural.
 
-### ✨ User Experience
+### User Experience
 
 Sometimes the biggest improvement isn't a new feature.
-
 Sometimes it's removing three clicks.
 
 ---
@@ -72,15 +71,7 @@ I'm okay with that.
 
 ## Outside of coding
 
-When I'm not building software you'll probably find me:
-
-📚 Reading fantasy and romance novels
-🎮 Gaming
-🎹 Playing piano
-🎤 Singing and leading worship
-☕ Debating whether another refactor is really necessary
-
-(It's always necessary.)
+When I'm not building software you'll probably find me reading fantasy and romance novels, gaming, playing piano or spending time with the people I love.
 
 ---
 
